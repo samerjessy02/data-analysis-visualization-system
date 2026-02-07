@@ -1,0 +1,10 @@
+col_name,dtype,mean,std,min,max,unique_vals
+order_id,int,1013.0,7.211102550927978,1001,1025,
+product,string,,,,,"['Laptop', 'Desk Chair', 'Monitor', 'Notebook', 'Smartphone', 'Bookshelf', 'Keyboard', 'Printer', 'Desk', 'Mouse', 'Filing Cabinet', 'Tablet', 'Office Chair', 'Pen Set', 'Webcam', 'Desk Lamp', 'Router', 'Stapler', 'Headphones', 'Whiteboard', 'USB Drive', 'Conference Table', 'Scanner', 'Paper Shredder', 'Projector']"
+category,string,,,,,"['Electronics', 'Furniture', 'Office Supplies', None]"
+quantity,int,12.5,21.42623003081348,1,100,
+price,float,273.22,293.16487101970455,2.5,1200.0,
+discount,float,0.08958333333333335,0.06451609403000842,0.0,0.2,
+revenue,float,671.91,453.8157383784745,200.0,2160.0,
+region,string,,,,,"['North', 'South', 'East', 'West']"
+customer_type,string,,,,,"['Premium', 'Regular']"

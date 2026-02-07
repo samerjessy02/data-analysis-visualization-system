@@ -1,0 +1,10 @@
+column,dtype,viz_type
+order_id,int,numerical
+product,string,categorical
+category,string,categorical
+quantity,int,numerical
+price,float,numerical
+discount,float,numerical
+revenue,float,numerical
+region,string,categorical
+customer_type,string,categorical

@@ -1,0 +1,26 @@
+order_id,product,category,quantity,price,discount,revenue,region,customer_type
+1001,Laptop,Electronics,2,1200.0,0.1,2160.0,North,Premium
+1002,Desk Chair,Furniture,5,250.0,0.15,1062.5,South,Regular
+1003,Monitor,Electronics,3,350.0,0.05,997.5,East,Premium
+1004,Notebook,Office Supplies,50,5.0,0.0,250.0,West,Regular
+1005,Smartphone,Electronics,1,800.0,,800.0,North,Premium
+1006,Bookshelf,Furniture,2,180.0,0.1,324.0,South,Regular
+1007,Keyboard,Electronics,10,75.0,0.2,600.0,East,Premium
+1008,Printer,Electronics,1,450.0,0.1,405.0,West,Regular
+1009,Desk,Furniture,3,320.0,0.15,816.0,North,Premium
+1010,Mouse,Electronics,15,25.0,0.0,375.0,South,Regular
+1011,Filing Cabinet,Furniture,,200.0,0.1,360.0,East,Premium
+1012,Tablet,Electronics,4,400.0,0.05,1520.0,West,Premium
+1013,Office Chair,Furniture,6,280.0,0.2,1344.0,North,Regular
+1014,Pen Set,Office Supplies,100,2.5,0.0,250.0,South,Regular
+1015,Webcam,Electronics,8,95.0,0.1,684.0,East,Premium
+1016,Desk Lamp,Furniture,12,45.0,0.05,513.0,West,Regular
+1017,Router,Electronics,3,120.0,0.15,306.0,North,Premium
+1018,Stapler,Office Supplies,25,8.0,0.0,200.0,South,Regular
+1019,Headphones,Electronics,7,150.0,0.1,945.0,East,Premium
+1020,Whiteboard,,4,85.0,0.05,323.0,West,Regular
+1021,USB Drive,Electronics,30,15.0,0.0,450.0,North,Regular
+1022,Conference Table,Furniture,1,650.0,0.2,520.0,South,Premium
+1023,Scanner,Electronics,2,280.0,0.1,504.0,East,Premium
+1024,Paper Shredder,Office Supplies,5,95.0,0.05,451.25,West,Regular
+1025,Projector,Electronics,1,750.0,0.15,637.5,North,Premium

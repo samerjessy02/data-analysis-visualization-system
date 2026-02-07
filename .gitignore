@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated files - DO NOT UPLOAD THESE
+plots/
+data/visualizations/
+*.png
+*.jpg
+data/analysis.csv
+data/output.csv
+data/normalized.csv
+data/filtered.csv
+out.csv
+
+# Keep original data files
+!data/*.csv
